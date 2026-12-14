@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Load the p5.js library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+
+<body>
+
+  <h1>ABOUT ME</h1>
+
+  <div class="about">
+
+    <h2>Hi my name is Zara!!!!!!</h2>
+
+    <p>
+      I am a freshman at Indiana University. I study informatics and biotechnology.
+      With my degree, I plan on entering the medical industry from a technological standpoint.
+    </p>
+
+    <p>
+      I want to get involved in many things at Indiana University. I plan on rushing
+      a sorority during the spring and I also want to be a part of some business clubs
+      to help me integrate myself in a business setting along with my Luddy degree.
+      I think getting involved is the most important thing you can do as a student,
+      so I want to maximize that as much as I can. Another goal I have is to maintain
+      over a 3.8 GPA during college.
+    </p>
+
+    <details>
+      <summary>My Favorites</summary>
+
+      <h3>Movies</h3>
+
+      <div class="movie">
+        <img src="https://miro.medium.com/1*o3-4IN3RyVefqL7PezzQpw.jpeg" alt="Wild Child">
+        <p>Wild Child</p>
+      </div>
+
+      <div class="movie">
+        <img src="https://m.media-amazon.com/images/M/MV5BYmYyMDZhMDMtNTIxMy00NjkxLWEyYmQtYWRiNmNjOGVmMmVhXkEyXkFqcGdeQWFybm8@._V1_.jpg" alt="The Odyssey">
+        <p>The Odyssey</p>
+      </div>
+
+      <div class="movie">
+        <img src="https://www.movieshowplus.com/uploads/3/0/9/0/30906545/monte-carlo-image-still7_orig.jpg" alt="Monte Carlo">
+        <p>Monte Carlo</p>
+      </div>
+
+      <h3>Websites</h3>
+      <ul>
+        <li><a href="https://www.youtube.com">YouTube</a></li>
+        <li><a href="https://www.reddit.com">Reddit</a></li>
+        <li><a href="https://www.amazon.com">Amazon</a></li>
+      </ul>
+
+      <h3>Hobbies</h3>
+      <ul>
+        <li>Golfing</li>
+        <li>Cooking</li>
+        <li>Connecting with others</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>My Interests</summary>
+
+      <h3>Self Care</h3>
+      <div class="interests">
+        <img src="https://domf5oio6qrcr.cloudfront.net/medialibrary/15734/istock-478921850.jpg" alt="Self care">
+
+      </div>
+
+      <h3>Science/Biology</h3>
+
+      <h3>Interior Design</h3>
+    </details>
+
+    <details>
+      <summary>My DIY Face Picture</summary>
+      <div id="p5-canvas"></div>
+    </details>
+
+    <!-- Link to My Work page -->
+    <p style="margin-top: 30px;">
+      <a href="my_work.html">My Work →</a>
+    </p>
+
+  </div>
+
+  <script>
+    function setup() {
+      let size = 200;
+      let cnv = createCanvas(size, size);
+      cnv.parent("p5-canvas");
+      cnv.style("max-width", "100%");
+      cnv.style("height", "auto");
+
+      let cx = width / 2;
+      let cy = height / 2;
+
+      background("#C7CEEA");
+      fill("#F5E07A");
+      stroke("#333333");
+      strokeWeight(size * 0.015);
+      circle(cx, cy, size * 0.7);
+      noStroke();
+      fill("#FFB7B2");
+      circle(cx - size * 0.16, cy + size * 0.06, size * 0.105);
+      circle(cx + size * 0.16, cy + size * 0.06, size * 0.105);
